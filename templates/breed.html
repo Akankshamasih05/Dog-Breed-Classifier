@@ -1,0 +1,210 @@
+{% extends 'base.html' %}
+
+{% block bodyblock %}
+
+<br>
+<h3 style="text-align: center; color: black;font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Dog Breeds which model can predict :</h3>
+<br>
+<center>
+  <label for="search">Search Breed:</label>
+  <input type="search" id="search" name="search">
+  <input type="submit">
+<style>
+
+
+table, th, td {
+  border: 1px solid white;
+  border-collapse: collapse;
+}
+th, td {
+  background-color: #333c44;
+  color: #ffffff
+}
+th, td {
+  padding: 15px;
+}
+</style>
+<!---
+<br>
+<div class="container">
+  <div class="row" style="margin-bottom: 1em;">
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-primary"  >Afghan Hound</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-success">Basenji</button></div>
+    <div class="col-md"style="margin-left: 1em;" ><button type="button" class="btn btn-danger">Beagle</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-primary"  >Afghan Hound</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-danger">Boxer</button></div>
+    <div class="col-md"style="margin-left: 1em;" ><button type="button" class="btn btn-success">Blood Hound</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-primary">Bull mastiff</button></div>
+
+   </div>
+   <div class="row" style="margin-bottom: 1em;">
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-primary" >Chihuahua</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-secondary">Collie</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-success">Doberman</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-secondary">French Bulldog</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-primary">German Shepherd</button></div>
+   </div>
+    <div class="row" style="margin-bottom: 1em;">
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-primary">Golden Retriever</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-secondary">Great Dane</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-success">Samoyed</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-danger">Italian Greyhound</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-danger">Kerry Blue Terrier</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-success">Labrador Retriever</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-secondary">Miniature Poodle</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-primary">Pug</button></div>
+    
+
+    </div>
+    <div class="row" style="margin-bottom: 1em;">
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-danger" >Old English Sheepdog</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-warning">Irish Water Spaniel</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-primary">Miniature Pinscher</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-warning">Rottweiler</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-danger">Saint Bernard</button></div>
+    
+
+    </div>
+    <div class="row">
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-success">Shih Tzu</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-danger">Siberian Husky</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-warning">Standard Poodle</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-warning">Tibetian Mastiff</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-danger">Yorkshire Terrier</button></div>
+    <div class="col-md" style="margin-left: 1em;"><button type="button" class="btn btn-success">Basset</button></div>
+    </div>
+</div>
+<br>
+<br>
+--->
+<br>
+<br>
+<table style="width:100%">
+
+  <tr>
+
+    <th style="width: 90%">BREEDS</th>
+    <th>Info</th>
+
+  </tr>
+  <tr>
+    <td>AFGHAN HOUND </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>BASENJI </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>BEAGLE </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>BOXER </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>BLOOD HOUND </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>BULL MASTIFF </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>CHIHUAHUA </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>COLLIE </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>DOBERMAN </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>FRENCH BULLDOG </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>GERAMN SHEPHERD </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>GOLD RETRIEVER </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>GREAT DANE</td>
+    <td><button type="button">&#9432</button></td>
+  </tr><tr>
+    <td>SAMOYED </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>ITALIAN GREYHOUND </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>KERRY BLUE TERRIER </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>LABRADOR RETRIEVER </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>MINIATURE POODLE </td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>PUG</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>OLD ENGLISH SHEEPDOG</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>IRISH WATER SPANIEL</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>MINIATURE PINSCHER</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>ROTTWEILER</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>SAINT BERNARD</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>SHIH TZU</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>SIBERIAN HUSKY</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>TIBETIAN MASTIFF</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>STANDARD POODLE</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>YORKSHIRE TERRIER</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+  <tr>
+    <td>BASSET</td>
+    <td><button type="button">&#9432</button></td>
+  </tr>
+
+{% endblock bodyblock %}
